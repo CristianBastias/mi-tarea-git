@@ -1,44 +1,72 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Estilos generales */
 body {
-  margin: 0;
-  font-family: Arial, sans-serif;
-  background: #1e1e2f;
+    font-family: Arial, sans-serif;
 
-  display: flex;
-  justify-content: center;
-  align-items: center;
+    background: linear-gradient(135deg, #1e1e2f, #343a40);
 
-  height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    height: 100vh;
 }
 
-h1 {
-    color: #ff6b6b; 
-}
-
+/* Contenedor principal */
 .container {
-  background: white;
-  padding: 30px;
-  border-radius: 10px;
-  text-align: center;
+    background-color: white;
+
+    padding: 30px;
+
+    border-radius: 10px;
+
+    text-align: center;
+
+    box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+
+    border: 1px solid #ddd;
 }
 
-button {
-  background: #6c63ff;
-  color: white;
-  border: none;
-  padding: 10px 20px;
+/* Título */
+h1 {
+    margin-bottom: 15px;
+
+    color: #6c63ff;
 }
 
+/* Párrafo */
+p {
+    margin-bottom: 20px;
+}
+
+/* Botón */
 button {
-    background: #2ecc71;
+    background-color: #ff4d6d;
+
     color: white;
+
     border: none;
-    padding: 12px 28px; 
+
+    border-radius: 8px;
+
+    padding: 15px 30px;
+
     font-size: 16px;
-    border-radius: 5px;
+
     cursor: pointer;
-    transition: background 0.3s ease; 
-  }
-button:hover {
-    background: #27ae60; 
+
+    transition: 0.3s;
 }
 
+/* Hover del botón */
+button:hover {
+    background-color: #e63956;
+
+    transform: scale(1.05);
+}
