@@ -1,0 +1,43 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #0f1123; /* Fondo ultra oscuro profundo */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+h1 {
+    color: #ff6b6b; /* Color coral moderno */
+}
+
+.container {
+    background: white;
+    padding: 30px;
+    border-radius: 15px; /* Bordes ligeramente más redondeados */
+    text-align: center;
+    /* Añadimos una sombra elegante (box-shadow) */
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+button {
+  background: #6c63ff;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+}
+button {
+    background: #2ecc71; /* Color verde esmeralda */
+    color: white;
+    border: none;
+    padding: 12px 28px; /* Incrementamos el tamaño */
+    font-size: 16px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background 0.3s ease; /* Transición suave para el hover */
+}
+button:hover {
+    background: #27ae60; /* Verde más oscuro al pasar el cursor */
+}
