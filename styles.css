@@ -10,6 +10,10 @@ body {
   height: 100vh;
 }
 
+h1 {
+    color: #ff6b6b; /* Color coral moderno */
+}
+
 .container {
   background: white;
   padding: 30px;
